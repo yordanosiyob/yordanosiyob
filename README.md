@@ -1,40 +1,35 @@
 # Yordanos Mebrahtu
 
-**Software Development Student | Full-Stack** | TypeScript · React · Next.js · C# · .NET
+**Full-Stack Developer (Student)** | TypeScript · React · Next.js · C# · .NET
 
-I am a software development student with hands-on experience across the full stack, from user interfaces and API design to databases and deployment. I am currently completing my internship as a Software Developer Intern at DxO Labs in Paris, graduating in April 2027, and I am open to junior full-stack and software developer roles.
+Software development student graduating in April 2027, currently a Software Developer Intern at DxO Labs in Paris. I am looking for junior full-stack or software developer roles starting after graduation.
 
 ## Experience
 
 ### Software Developer Intern, DxO Labs
-Contributing to the development of an internal web application for laboratory data management and operational workflows.
+Developing an internal web application that gives laboratory staff one place to find and manage information that was previously spread across multiple tools and data sources.
 
-- Developing full-stack features including search, filtering, sorting, pagination and navigation across related data
-- Building user interfaces and detail views that centralize information previously spread across multiple tools and data sources
-- Developing reusable React components, API routes, database queries and server-side application logic
-- Implementing authentication, role-based access control and data validation
-- Coordinating development activities and collaborating with supervisors, stakeholders and UX colleagues to define requirements, review user flows and improve interface consistency
-- Working in an agile team throughout the development lifecycle with Jira, feature branches, pull requests, code reviews, testing, automated builds and CI/CD
+- Built full-stack features for search, filtering, sorting, pagination and navigation across related data, making it faster to find and work with information
+- Developed reusable React components, API routes, database queries and server-side logic
+- Implemented authentication, role-based access control and data validation
+- Coordinated development work and collaborated with stakeholders and UX colleagues on requirements, user flows and interface consistency
+- Worked in an agile team with Jira, pull requests, code reviews, testing and CI/CD
 
 ## Technical skills
 
 | Area | Technologies |
 |---|---|
-| Frontend | TypeScript, React, Next.js, Tailwind CSS, HTML, CSS |
+| Frontend | TypeScript, React, Next.js, Tailwind CSS |
 | Backend | C#, .NET, ASP.NET Core, Node.js, REST APIs |
 | Databases | SQL Server, MySQL, SQLite, Entity Framework Core |
-| Tools and DevOps | Git, GitHub, GitHub Actions, Docker, Azure, Bamboo CI/CD, Jira |
-| Methods | Agile, Scrum, test-driven development, unit testing with xUnit and Moq |
+| Tools | Git, GitHub Actions, Docker, Azure, Jira |
+| Methods | Agile/Scrum, test-driven development, unit testing with xUnit and Moq |
 
 ## Featured projects
 
-- **[HelloSkin](https://github.com/yordanosiyob/HelloSkin)**: Full-stack e-commerce platform with an integrated community portal, developed in a team of five using ASP.NET Core MVC and Entity Framework Core. I served as co-Scrum Master and was responsible for the backend of the community features.
+- **[HelloSkin](https://github.com/yordanosiyob/HelloSkin)**: Full-stack e-commerce platform with a community portal, built in a team of five with ASP.NET Core MVC and Entity Framework Core. I was co-Scrum Master and responsible for the backend of the community features: forum, comments, nested replies and the follow system.
 - **[PubAPI](https://github.com/yordanosiyob/PubAPI)**: RESTful Web API with full CRUD functionality, built with ASP.NET Core, Entity Framework Core and SQL Server.
-- **[TDD-TicketBooking](https://github.com/yordanosiyob/TDD-TicketBooking)**: Ticket booking core library developed with test-driven development, using xUnit, Moq and automated testing with GitHub Actions.
-- **[MemoryGame](https://yordanosiyob.github.io/MemoryGame-yordanosiyob/)**: Interactive browser game built with JavaScript. [Live demo](https://yordanosiyob.github.io/MemoryGame-yordanosiyob/)
+- **[TDD-TicketBooking](https://github.com/yordanosiyob/TDD-TicketBooking)**: Booking library developed with test-driven development, using xUnit, Moq and automated tests in GitHub Actions.
 
 ## Contact
-
-I am actively seeking junior full-stack or software developer positions starting in 2027. Feel free to reach out via LinkedIn or email.
-
 [LinkedIn](https://www.linkedin.com/in/yordanos-iyob-mebrahtu-0a371a141/) · [Email](mailto:yordanos.mebrahtu.dev@gmail.com)
