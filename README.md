@@ -27,7 +27,7 @@ Developing an internal web application that gives laboratory staff one place to 
 
 ## Featured projects
 
-- **[HelloSkin](https://github.com/yordanosiyob/HelloSkin)**: Full-stack e-commerce platform with a community portal, built in a team of five with ASP.NET Core MVC and Entity Framework Core. I was co-Scrum Master and responsible for the backend of the community features: forum, comments, nested replies and the follow system.
+- **[HelloSkin](https://github.com/yordanosiyob/HelloSkin)**: Full-stack e-commerce platform with a community portal, built in a team of five with ASP.NET Core MVC and Entity Framework Core. I was co-Scrum Master and responsible for the backend of the community features: forum, comments, nested replies and the follow system. [Live demo](https://helloskin-yordanos-app-dqa0h8fch0gpcxam.swedencentral-01.azurewebsites.net)
 - **[PubAPI](https://github.com/yordanosiyob/PubAPI)**: RESTful Web API with full CRUD functionality, built with ASP.NET Core, Entity Framework Core and SQL Server.
 - **[TDD-TicketBooking](https://github.com/yordanosiyob/TDD-TicketBooking)**: Booking library developed with test-driven development, using xUnit, Moq and automated tests in GitHub Actions.
 
