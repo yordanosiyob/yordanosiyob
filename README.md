@@ -1,18 +1,19 @@
-# Yordanos Mebrahtu
+# Yordanos Iyob Mebrahtu
 
-**Full-Stack Developer (Student)** | TypeScript · React · Next.js · C# · .NET
+**Full-Stack Developer** | TypeScript · React · Next.js · C# · .NET
 
-Software development student graduating in April 2027, currently a Software Developer Intern at DxO Labs in Paris. I am looking for junior full-stack or software developer roles starting after graduation.
+Full-stack developer based in Paris, currently working as a Software Developer at DxO Labs. I build web applications across the stack, from React interfaces to APIs and databases, and I enjoy turning real user needs into clear, reliable software. Open to full-stack and software developer roles from April 2027.
 
 ## Experience
 
-### Software Developer Intern, DxO Labs
+### Software Developer Intern, DxO Labs (Paris)
+
 Developing an internal web application that gives laboratory staff one place to find and manage information that was previously spread across multiple tools and data sources.
 
 - Built full-stack features for search, filtering, sorting, pagination and navigation across related data, making it faster to find and work with information
 - Developed reusable React components, API routes, database queries and server-side logic
 - Implemented authentication, role-based access control and data validation
-- Coordinated development work and collaborated with stakeholders and UX colleagues on requirements, user flows and interface consistency
+- Collaborated with stakeholders and UX colleagues on requirements, user flows and interface consistency
 - Worked in an agile team with Jira, pull requests, code reviews, testing and CI/CD
 
 ## Technical skills
@@ -27,9 +28,10 @@ Developing an internal web application that gives laboratory staff one place to 
 
 ## Featured projects
 
-- **[HelloSkin](https://github.com/yordanosiyob/HelloSkin)**: Full-stack e-commerce platform with a community portal, built in a team of five with ASP.NET Core MVC and Entity Framework Core. I was co-Scrum Master and responsible for the backend of the community features: forum, comments, nested replies and the follow system. [Live demo](https://helloskin-yordanos-app-dqa0h8fch0gpcxam.swedencentral-01.azurewebsites.net)
+- **[HelloSkin](https://github.com/yordanosiyob/HelloSkin)**: full-stack e-commerce platform with a community portal, built in a team of five with ASP.NET Core MVC and Entity Framework Core. I was co-Scrum Master and responsible for the backend of the community features: forum, comments, nested replies and the follow system. [Live demo](https://helloskin-yordanos-app-dqa0h8fch0gpcxam.swedencentral-01.azurewebsites.net/)
 - **[PubAPI](https://github.com/yordanosiyob/PubAPI)**: RESTful Web API with full CRUD functionality, built with ASP.NET Core, Entity Framework Core and SQL Server.
-- **[TDD-TicketBooking](https://github.com/yordanosiyob/TDD-TicketBooking)**: Booking library developed with test-driven development, using xUnit, Moq and automated tests in GitHub Actions.
+- **[TDD-TicketBooking](https://github.com/yordanosiyob/TDD-TicketBooking)**: booking library developed with test-driven development, using xUnit, Moq and automated tests in GitHub Actions.
 
 ## Contact
+
 [LinkedIn](https://www.linkedin.com/in/yordanos-iyob-mebrahtu-0a371a141/) · [Email](mailto:yordanos.mebrahtu.dev@gmail.com)
